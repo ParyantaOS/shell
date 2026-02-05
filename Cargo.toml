@@ -1,0 +1,11 @@
+[package]
+name = "shell"
+version = "0.1.0"
+edition = "2021"
+authors = ["ParyantaOS Team"]
+license = "MIT OR Apache-2.0"
+description = "ParyantaOS shell (compiles to Wasm)"
+repository = "https://github.com/ParyantaOS/shell"
+
+[lib]
+crate-type = ["cdylib"]
